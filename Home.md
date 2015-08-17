@@ -17,8 +17,10 @@ MongoDB is also depending on the BSON package. This package is responsible for (
 ## Things to do
 
 * Authentication must be tested now that accounting is in place. Also methods to control roles must be implemented.
-* There are lots of mongo methods still to be written See the README.
+* There are lots of mongo methods still to be written, see the README in [MARTIMM/mongo-perl6-driver](https://github.com/MARTIMM/mongo-perl6-driver).
 * Try to speed up things.
+* More documentation.
+* Testing more of MapReduce and other JavaScript things
 
 ## More things to do but not on a very high priority
 
