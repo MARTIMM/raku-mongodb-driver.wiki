@@ -1,10 +1,10 @@
 # Welcome to the Mongo Perl6 driver wiki!
 
-This set of modules will (hopefully) provide access to a mongodb database server. What is important here is that the code is written to talk against servers of which the version is higher than 3.*. There are many changes compared to version 2.* that I decided to go for the newest bloke in town because Perl 6 also is.
+This set of modules will (hopefully) provide access to a mongodb database server. What is important here is that the code is written to talk against servers of which the version is higher than 3.\*. There are many changes compared to version 2.\* that I decided to go for the newest bloke in town because Perl 6 also is.
 
 Perl 6 is still not out but will perhaps this year(2015). In the mean time things are still changing and because of that this code might need to change too. Keep your implementation up to date. That is, the modules are tested against Rakudo Perl using moarvm.
 
-MongoDB is also depending on the BSON package. This package is responsible for (de)serializing documents transported to and from the server.
+MongoDB is also depending on the BSON package beside others. This package is responsible for (de)serializing documents transported to and from the server.
 
 ## What is accomplished until now
 
