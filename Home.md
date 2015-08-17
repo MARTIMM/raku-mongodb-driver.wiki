@@ -1,5 +1,3 @@
-<html>
-<body>
 # Welcome to the Mongo Perl6 driver wiki!
 
 This set of modules will (hopefully) provide access to a mongodb database server. What is important here is that the code is written to talk against servers of which the version is higher than 3.\*. There are many changes compared to version 2.\* that I decided to go for the newest bloke in town because Perl 6 also is.
@@ -28,7 +26,3 @@ MongoDB is also depending on the BSON package beside others. This package is res
 
 * Replication is a next step. Method and test needs to be written. Mongo server test setup might prove to be a more difficult task.
 * Sharding is also something to think about. 
-
-
-</body>
-</html>
