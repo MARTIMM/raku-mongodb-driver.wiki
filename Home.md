@@ -18,6 +18,7 @@ MongoDB is also depending on the BSON package. This package is responsible for (
 
 * Authentication must be tested now that accounting is in place. Also methods to control roles must be implemented.
 * There are lots of mongo methods still to be written See the README.
+* Try to speed up things.
 
 ## More things to do but not on a very high priority
 * Replication is a next step. Method and test needs to be written. Mongo server test setup might prove to be more difficult task.
