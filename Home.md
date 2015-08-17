@@ -12,7 +12,7 @@ MongoDB is also depending on the BSON package. This package is responsible for (
 * Methods are added to get some information about the CRUD operations like counting and skipping records
 * Additional operations are added to control databases, collections and indexes such as create and drop. Indexes are used to speed up CRUD operations. Methods to get information about the database and collection are also implemented. Examples are version, build_info and list_collections.
 * Testing is now using a sand-boxed mongo server leaving any existing running database in peace. The disadvantage of this approach is that testing takes a lot more time because when mongod starts for the first time, it needs to initialize its environment by creating some files taking up several gigabytes besides a lot of other files like the pid file and lock files. There are also advantages like no accidental messing up user data and testing several mongodb facilities like authentication, replication and sharding. It is also possible to setup more interesting test cases with other databases and collections and references between them.
-* Methods to create accounts. Now that the mongo server is sand-boxed the authentication can also be tested. This is still a todo.
+* Methods to create accounts. Now that the mongo server is sand-boxed the authentication can also be tested. This is still a todo, see below.
 
 ## Things to do
 
@@ -21,7 +21,8 @@ MongoDB is also depending on the BSON package. This package is responsible for (
 * Try to speed up things.
 
 ## More things to do but not on a very high priority
-* Replication is a next step. Method and test needs to be written. Mongo server test setup might prove to be more difficult task.
+
+* Replication is a next step. Method and test needs to be written. Mongo server test setup might prove to be a more difficult task.
 * Sharding is also something to think about. 
 
 
