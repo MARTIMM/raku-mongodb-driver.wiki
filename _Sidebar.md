@@ -1,4 +1,3 @@
 [Home](https://github.com/MARTIMM/mongo-perl6-driver/wiki)
 
-Basic use
-  * [Connecting your application](https://github.com/MARTIMM/mongo-perl6-driver/wiki/Connecting-your-app)
+[MongoDB Howto in perl6](http://martimm.github.io/)
