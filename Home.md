@@ -8,7 +8,12 @@ MongoDB is also depending on the BSON package beside others. This package is res
 
 # Big changes
 
-After getting some insight provided by A.Jesse Jiryu Davis and David Golden big changes are necessary. In BSON a module is made called BSON::Document which will become the main vehicle to store documents and commands whithout loosing input order like a Hash does. The second main change is slashing out many helper functions and show how to do it yourself using the information from the MongoDB document reference. The things mentioned below will become different then.
+After getting some insight provided by A.Jesse Jiryu Davis and David Golden big changes are necessary. 
+* In BSON a module is made called BSON::Document which will become the main vehicle to store documents and commands whithout loosing input order like a Hash does.
+* Slash out many helper functions and show how to do it yourself using the information from the MongoDB document reference.
+* Because of the above much of the wire protocol can be removed.
+
+It follows that many of the things mentioned below will become different then.
 
 ## What is accomplished until now
 
