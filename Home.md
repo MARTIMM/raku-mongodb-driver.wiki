@@ -6,6 +6,10 @@ Perl 6 is still not out but will perhaps this year(2015). In the mean time thing
 
 MongoDB is also depending on the BSON package beside others. This package is responsible for (de)serializing documents transported to and from the server.
 
+# Big changes
+
+After getting some insight provided by A.Jesse Jiryu Davis and David Golden big changes are necessary. In BSON a module is made called BSON::Document which will become the main vehicle to store documents and commands whithout loosing input order like a Hash does. The second main change is slashing out many helper functions and show how to do it yourself using the information from the MongoDB document reference. The things mentioned below will become different then.
+
 ## What is accomplished until now
 
 * Simple CRUD operations. While these functions are in place it should be tested more fully to see if all mongo commands are understood. Examples like use of $gt in searches and updates.
